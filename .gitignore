@@ -11,6 +11,10 @@ scratch/
 .wrangler/
 .agents/
 .impeccable/
+opengym/
+backups/
+*.xlsm
+*.env*
 
 # Node & Build
 node_modules/
